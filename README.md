@@ -11,3 +11,7 @@
 
 ## APK Build
 GitHub Actions-এ "Build Gmail Creator Pro APK" workflow push বা manual dispatch-এ চালু হয়। সফল হলে Actions run-এর Artifacts থেকে debug APK ডাউনলোড করা যাবে।
+
+
+## Android build
+The GitHub Actions workflow accepts Android SDK licenses automatically before compiling the debug APK.
