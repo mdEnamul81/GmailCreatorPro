@@ -65,7 +65,7 @@ class MainActivity : Activity() {
         emailInput = EditText(this).apply {
             hint = "example@gmail.com"
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_EMAIL_ADDRESS
-            singleLine = true
+            setSingleLine(true)
             setTextColor(Color.WHITE)
             setHintTextColor(Color.LTGRAY)
             setPadding(dp(12), 0, dp(12), 0)
